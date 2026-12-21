@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210" role="img" aria-labelledby="t">
+  <title id="t">Motor insurance launch: quote, bind, payment and activation on OpenGI. Alfred, technical lead.</title>
+  <style>
+    .f { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="598" height="208" rx="16" fill="#19191f" stroke="#2a2a33"/>
+  <rect x="18" y="18" width="150" height="174" rx="12" fill="#16231d"/>
+  <g fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- quote doc -->
+    <path d="M46 56h14l6 6v18h-20z"/><path d="M60 56v6h6"/><path d="M50 68h10M50 74h7"/>
+    <!-- bind shield -->
+    <path d="M128 56l11 4v8c0 7-5 11-11 13c-6-2-11-6-11-13v-8z"/><path d="M123 68l3 3l6-6"/>
+    <!-- pay card -->
+    <rect x="114" y="132" width="28" height="19" rx="3"/><line x1="114" y1="138" x2="142" y2="138"/><line x1="119" y1="145" x2="126" y2="145"/>
+    <!-- activate -->
+    <circle cx="56" cy="141" r="11"/><path d="M51 141l3.5 3.5l6.5-6.5"/>
+    <g stroke="#3f4a45" stroke-dasharray="3 4">
+      <line x1="72" y1="68" x2="112" y2="68"/><line x1="128" y1="88" x2="128" y2="126"/><line x1="108" y1="141" x2="72" y2="141"/>
+    </g>
+    <circle r="3" fill="#f4f4f5" stroke="none" filter="url(#glow)">
+      <animateMotion dur="4.5s" begin="0s" repeatCount="indefinite" path="M72 68 H112 M128 88 V126 M108 141 H72"/>
+    </circle>
+  </g>
+  <text class="f" x="192" y="50" font-size="12.5" font-weight="700" fill="#6ee7b7" letter-spacing="1.8">01 / INSURANCE</text>
+  <text class="f" x="191" y="88" font-size="26" font-weight="700" fill="#f4f4f5">Motor insurance launch</text>
+  <text class="f" x="192" y="120" font-size="16" fill="#d4d4d8">Quote → bind → payment → activation</text>
+  <text class="f" x="192" y="150" font-size="14" fill="#8b8b96">OpenGI · Mobius · FastAPI · Step Functions</text>
+  <text class="f" x="192" y="182" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1.6">ALFRED® · TECHNICAL LEAD</text>
+</svg>

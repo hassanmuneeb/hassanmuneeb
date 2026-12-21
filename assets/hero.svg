@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Muneeb ul Hassan — Staff Software Engineer, AI-Native</title>
+  <desc id="d">A brief becomes a spec, coding agents build it, every change is reviewed, and it ships to production.</desc>
+  <style>
+    .f { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .lbl { font-size: 11px; font-weight: 600; letter-spacing: 1.2px; }
+  </style>
+  <defs>
+    <pattern id="grid" width="120" height="68" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V68" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="#17171c"/>
+  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+
+  <!-- identity -->
+  <rect x="48" y="40" width="132" height="28" rx="14" fill="#262236"/>
+  <text class="f" x="114" y="59" font-size="13" font-weight="600" fill="#c4b5fd" text-anchor="middle">hassanmuneeb</text>
+
+  <text class="f" x="46" y="124" font-size="48" font-weight="800" fill="#f4f4f5" letter-spacing="-0.5">MUNEEB UL</text>
+  <text class="f" x="46" y="176" font-size="48" font-weight="800" fill="#f4f4f5" letter-spacing="-0.5">HASSAN<tspan fill="#fb7185">.</tspan></text>
+
+  <text class="f" x="48" y="214" font-size="16" font-weight="700" fill="#c4b5fd" letter-spacing="1.6">STAFF SOFTWARE ENGINEER · AI-NATIVE</text>
+  <text class="f" x="48" y="246" font-size="17" fill="#a1a1aa">Taking regulated products from spec to production.</text>
+
+  <rect x="48" y="272" width="300" height="32" rx="16" fill="#25252d"/>
+  <circle cx="68" cy="288" r="4" fill="#6ee7b7"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text class="f" x="82" y="293" font-size="13" fill="#e4e4e7" letter-spacing="0.4">ALFRED® · LONDON  /  LAHORE, PK</text>
+
+  <!-- flow: spec → agents → review → production -->
+  <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="700" y1="150" x2="752" y2="150" stroke="#8b8b9a" stroke-dasharray="4 5"/>
+    <line x1="848" y1="150" x2="900" y2="150" stroke="#8b8b9a" stroke-dasharray="4 5"/>
+    <line x1="996" y1="150" x2="1048" y2="150" stroke="#8b8b9a" stroke-dasharray="4 5"/>
+  </g>
+
+  <!-- node: SPEC (sky) -->
+  <g>
+    <rect x="604" y="102" width="96" height="96" rx="14" fill="#1b2230" stroke="#2f3d55"/>
+    <rect x="604" y="102" width="96" height="96" rx="14" fill="none" stroke="#93c5fd" stroke-width="1.6" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M639 120h20l8 8v24h-28z"/>
+      <path d="M659 120v8h8"/>
+      <path d="M645 136h4M653 136h8M645 143h4M653 143h8"/>
+    </g>
+    <text class="f lbl" x="652" y="180" fill="#dbeafe" text-anchor="middle">SPEC</text>
+  </g>
+
+  <!-- node: AGENTS (lavender) -->
+  <g>
+    <rect x="752" y="96" width="96" height="108" rx="14" fill="#231f33" stroke="#4a4170"/>
+    <rect x="752" y="96" width="96" height="108" rx="14" fill="none" stroke="#c4b5fd" stroke-width="1.6" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="800" cy="138" r="6" fill="#c4b5fd"/>
+      <line x1="800" y1="132" x2="800" y2="118"/><circle cx="800" cy="115" r="3"/>
+      <line x1="805" y1="141" x2="817" y2="149"/><circle cx="820" cy="151" r="3"/>
+      <line x1="795" y1="141" x2="783" y2="149"/><circle cx="780" cy="151" r="3"/>
+      <circle cx="800" cy="138" r="16" stroke-opacity="0.35" stroke-dasharray="2 4">
+        <animateTransform attributeName="transform" type="rotate" from="0 800 138" to="360 800 138" dur="12s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text class="f lbl" x="800" y="186" fill="#ede9fe" text-anchor="middle">AGENTS</text>
+  </g>
+
+  <!-- node: REVIEW (peach) -->
+  <g>
+    <rect x="900" y="102" width="96" height="96" rx="14" fill="#2a2119" stroke="#5a4330"/>
+    <rect x="900" y="102" width="96" height="96" rx="14" fill="none" stroke="#fdba74" stroke-width="1.6" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="6s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="none" stroke="#fdba74" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M948 118l16 6v10c0 10-7 16-16 19c-9-3-16-9-16-19v-10z"/>
+      <path d="M941 134l5 5l9-9"/>
+    </g>
+    <text class="f lbl" x="948" y="180" fill="#ffedd5" text-anchor="middle">REVIEW</text>
+  </g>
+
+  <!-- node: PRODUCTION (mint) -->
+  <g>
+    <rect x="1048" y="102" width="104" height="96" rx="14" fill="#18261f" stroke="#2f5242"/>
+    <rect x="1048" y="102" width="104" height="96" rx="14" fill="none" stroke="#6ee7b7" stroke-width="1.6" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="6s" begin="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1084" y="118" width="32" height="13" rx="3"/>
+      <rect x="1084" y="136" width="32" height="13" rx="3"/>
+      <line x1="1090" y1="124.5" x2="1096" y2="124.5"/>
+      <line x1="1090" y1="142.5" x2="1096" y2="142.5"/>
+    </g>
+    <circle cx="1109" cy="124.5" r="2.2" fill="#6ee7b7"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1109" cy="142.5" r="2.2" fill="#6ee7b7"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/></circle>
+    <text class="f lbl" x="1100" y="180" fill="#d1fae5" text-anchor="middle">PRODUCTION</text>
+  </g>
+
+  <!-- travelling signal -->
+  <circle r="4" fill="#f4f4f5" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M700 150 H752 M848 150 H900 M996 150 H1048" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <text class="f" x="878" y="248" font-size="11" font-weight="600" fill="#71717a" letter-spacing="2" text-anchor="middle">BRIEF TO PRODUCTION  /  EVERY CHANGE REVIEWED</text>
+</svg>
