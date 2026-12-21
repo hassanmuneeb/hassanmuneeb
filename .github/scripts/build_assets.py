@@ -230,7 +230,7 @@ def work():
   </g>""")
     H = 2 * CH + G
     alt = "; ".join(f"{c[1]}: {' '.join(c[2])} Outcome: {c[3]}." for c in CARDS)
-    write("work.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
+    write("selected-work.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
   <title id="t">Selected work. {alt}</title>
   <style>{STYLE}</style>
   {''.join(out)}

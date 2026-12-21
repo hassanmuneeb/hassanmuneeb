@@ -15,7 +15,7 @@ I take regulated products from build to launch. I work **AI-first**: I turn prod
 
 ### Selected work
 
-<img src="assets/work.svg" width="100%" alt="Selected work. Motor insurance launch on OpenGI: live in production within months. Dispatch, regulated messaging: shipped in about two weeks. AI test agent: test runs in seconds, not minutes. GNN Election Portal: live on national TV." />
+<img src="assets/selected-work.svg" width="100%" alt="Selected work. Motor insurance launch on OpenGI: live in production within months. Dispatch, regulated messaging: shipped in about two weeks. AI test agent: test runs in seconds, not minutes. GNN Election Portal: live on national TV." />
 
 <details>
 <summary><b>More from the build log</b></summary>
