@@ -176,22 +176,22 @@ CARDS = [
      ["Technical lead and partner contact on OpenGI's",
       "Mobius APIs: quote, bind, payment and",
       "activation, demoed live to OpenGI and Allianz."],
-     "fail-closed", "POLICY BINDING", ["OpenGI", "FastAPI", "Step Functions"], "shield"),
+     "Live in production within months", ["OpenGI", "FastAPI", "Step Functions"], "shield"),
     ("02 — MESSAGING · ALFRED®", "Dispatch",
      ["Regulated email, push and SMS with a provable",
       "record of every message, versioned event intake",
       "and daily integrity checks."],
-     "~2 weeks", "DISCOVERY → PRODUCTION", ["Customer.io", "EventBridge", "k6"], "fan"),
+     "Shipped in about two weeks", ["Customer.io", "EventBridge", "k6"], "fan"),
     ("03 — AGENTIC TESTING · ALFRED®", "AI test agent",
      ["Runs the mobile journey in a headless browser",
       "instead of a simulator, and showed fewer than",
       "half the quote questions affect price."],
-     "min → sec", "PER RUN · NO MODEL COST", ["Playwright", "React Native"], "bolt"),
+     "Test runs in seconds, not minutes", ["Playwright", "React Native"], "bolt"),
     ("04 — BROADCAST · GNN", "Election Portal",
      ["Built a national TV network's digital platform",
       "from scratch, plus a React app wired to Vizrt",
       "that drove live on-air election graphics."],
-     "on air", "LIVE NATIONAL TV", ["React", "Vizrt", "Laravel"], "signal"),
+     "Live on national TV", ["React", "Vizrt", "Laravel"], "signal"),
 ]
 
 ICONS = {
@@ -205,7 +205,7 @@ ICONS = {
 def work():
     CW, CH, G = 432, 312, 16
     out = []
-    for i, (eyebrow, title, body, metric, mlabel, tags, icon) in enumerate(CARDS):
+    for i, (eyebrow, title, body, outcome, tags, icon) in enumerate(CARDS):
         cx, cy = (i % 2) * (CW + G), (i // 2) * (CH + G)
         tag_svg, tx = [], 26
         for t in tags:
@@ -222,12 +222,14 @@ def work():
     <text class="serif" x="25" y="84" font-size="29" fill="{CREAM}">{title}</text>
     {lines}
     <line x1="26" y1="{CH - 124}" x2="{CW - 26}" y2="{CH - 124}" stroke="{LINE}"/>
-    <text class="serif" x="26" y="{CH - 82}" font-size="30" font-style="italic" fill="{GOLD}">{metric}</text>
-    <text class="mono" x="{CW - 26}" y="{CH - 84}" font-size="12" fill="{DIM}" letter-spacing="1.1" text-anchor="end">{mlabel}</text>
+    <circle cx="32" cy="{CH - 102}" r="6" fill="none" stroke="{CARAMEL}" stroke-width="1.5"/>
+    <path d="M29.2 {CH - 102}l2 2l3.8-3.8" fill="none" stroke="{CARAMEL}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="mono" x="45" y="{CH - 98}" font-size="12" fill="{CARAMEL}" letter-spacing="1.6">OUTCOME</text>
+    <text class="serif" x="26" y="{CH - 66}" font-size="23" font-style="italic" fill="{GOLD}">{outcome}</text>
     {''.join(tag_svg)}
   </g>""")
     H = 2 * CH + G
-    alt = "; ".join(f"{c[1]}: {' '.join(c[2])}" for c in CARDS)
+    alt = "; ".join(f"{c[1]}: {' '.join(c[2])} Outcome: {c[3]}." for c in CARDS)
     write("work.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
   <title id="t">Selected work. {alt}</title>
   <style>{STYLE}</style>

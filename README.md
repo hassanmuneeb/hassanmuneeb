@@ -15,12 +15,13 @@ I take regulated products from build to launch. I work **AI-first**: I turn prod
 
 ### Selected work
 
-<img src="assets/work.svg" width="100%" alt="Selected work: motor insurance launch on OpenGI with fail-closed binding; Dispatch, regulated messaging from discovery to production in about two weeks; an AI test agent that cut test runs from minutes to seconds; GNN's Election Portal driving live on-air graphics." />
+<img src="assets/work.svg" width="100%" alt="Selected work. Motor insurance launch on OpenGI: live in production within months. Dispatch, regulated messaging: shipped in about two weeks. AI test agent: test runs in seconds, not minutes. GNN Election Portal: live on national TV." />
 
 <details>
 <summary><b>More from the build log</b></summary>
 <br />
 
+- **Policies go live only when the insurer confirms.** Binding refuses rather than guesses, backed by scheduled reconciliation and alerting, so no customer is told they're covered when they aren't.
 - **Revenue blockers, found and fixed.** Traced near-total quote rejections from a panel insurer to a field dropped in transit, and caught a premium-collection bug in the first live order before the first Direct Debit was due.
 - **Business-process engine.** Event-driven state machines on AWS Step Functions with guarded transitions, a transactional outbox, conditional writes and redrive handling.
 - **Privacy-first growth stack.** EventBridge → Segment → Amplitude with consent gating and hashed identifiers, plus a Branch → Adjust migration with no data loss.
