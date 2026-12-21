@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="t">
+  <title id="t">Brewed in Lahore, shipped to London.</title>
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; }
+    .sans { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }</style>
+  <g fill="none" stroke="#b5783f" stroke-width="2" stroke-linecap="round" transform="translate(600 0)">
+    <path d="M-10 30c-6-7 6-11 0-19">
+      <animate attributeName="stroke-opacity" values="0;.9;0" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 6;0 -2" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 28c-6-7 6-11 0-19">
+      <animate attributeName="stroke-opacity" values="0;.9;0" dur="3s" begin="1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 6;0 -2" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M10 30c-6-7 6-11 0-19">
+      <animate attributeName="stroke-opacity" values="0;.9;0" dur="3s" begin="2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 6;0 -2" dur="3s" begin="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-22 40h40v14c0 11-9 18-20 18s-20-7-20-18z"/>
+    <path d="M18 44h4a7 7 0 0 1 0 14h-5"/>
+    <line x1="-28" y1="78" x2="24" y2="78"/>
+  </g>
+  <text class="serif" x="600" y="112" font-size="17" font-style="italic" fill="#a39382" text-anchor="middle">Brewed in Lahore, shipped to London.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Career route from Lahore in 2017 to Alfred in London (remote) in 2026: MobiWAC, Junior Web Developer, 2017; Pacific Pharma, IT Executive · SAP B1, 2017–19; Firebolt63, Full-Stack Developer, 2019; Gourmet / Gicoh, SWE → Principal · ★ EOTY ’21, 2020–26; Highnoon, Manager, Software Dev, 2024; US Group, Deputy Manager, IT, 2024–25; Alfred® · London, Staff Software Engineer, 2026 →.</title>
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; }
+    .sans { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
+    .route { stroke-dasharray: 3 7; }
+    .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 3s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .pop { opacity: 0; animation: pop .6s ease-out forwards; }
+    @keyframes pop { to { opacity: 1; } }
+  </style>
+  <rect width="1200" height="300" rx="18" fill="#15110f"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#2f2721"/>
+  <text class="mono" x="36" y="40" font-size="11.5" fill="#d9a066" letter-spacing="1.8">THE ROUTE SO FAR</text>
+  <text class="mono" x="1164" y="40" font-size="11" fill="#6f6256" letter-spacing="1.4" text-anchor="end">LAHORE → LONDON (REMOTE)</text>
+  <path d="M90 128 C118.3 139.3 203.3 196.0 260 196 C316.7 196.0 373.3 128.0 430 128 C486.7 128.0 543.3 196.0 600 196 C656.7 196.0 713.3 128.0 770 128 C826.7 128.0 886.7 196.0 940 196 C993.3 196.0 1065.0 139.3 1090 128" fill="none" stroke="#3a3029" stroke-width="2" class="route"/>
+  <path d="M90 128 C118.3 139.3 203.3 196.0 260 196 C316.7 196.0 373.3 128.0 430 128 C486.7 128.0 543.3 196.0 600 196 C656.7 196.0 713.3 128.0 770 128 C826.7 128.0 886.7 196.0 940 196 C993.3 196.0 1065.0 139.3 1090 128" fill="none" stroke="#d9a066" stroke-opacity="0.8" stroke-width="2" class="draw"/>
+  
+    <g style="animation-delay:0.25s" class="pop">
+      <circle cx="90" cy="128" r="6" fill="#15110f" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="90" y="64" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2017</text>
+      <text class="serif" x="90" y="86" font-size="18" fill="#f2e8da" text-anchor="middle">MobiWAC</text>
+      <text class="sans" x="90" y="104" font-size="12.5" fill="#a39382" text-anchor="middle">Junior Web Developer</text>
+    </g>
+    <g style="animation-delay:0.53s" class="pop">
+      <circle cx="260" cy="196" r="6" fill="#15110f" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="260" y="230" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2017–19</text>
+      <text class="serif" x="260" y="252" font-size="18" fill="#f2e8da" text-anchor="middle">Pacific Pharma</text>
+      <text class="sans" x="260" y="270" font-size="12.5" fill="#a39382" text-anchor="middle">IT Executive · SAP B1</text>
+    </g>
+    <g style="animation-delay:0.81s" class="pop">
+      <circle cx="430" cy="128" r="6" fill="#15110f" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="430" y="64" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2019</text>
+      <text class="serif" x="430" y="86" font-size="18" fill="#f2e8da" text-anchor="middle">Firebolt63</text>
+      <text class="sans" x="430" y="104" font-size="12.5" fill="#a39382" text-anchor="middle">Full-Stack Developer</text>
+    </g>
+    <g style="animation-delay:1.09s" class="pop">
+      <circle cx="600" cy="196" r="6" fill="#e8b77d" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="600" y="230" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2020–26</text>
+      <text class="serif" x="600" y="252" font-size="18" fill="#f2e8da" text-anchor="middle">Gourmet / Gicoh</text>
+      <text class="sans" x="600" y="270" font-size="12.5" fill="#a39382" text-anchor="middle">SWE → Principal · ★ EOTY ’21</text>
+    </g>
+    <g style="animation-delay:1.37s" class="pop">
+      <circle cx="770" cy="128" r="6" fill="#15110f" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="770" y="64" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2024</text>
+      <text class="serif" x="770" y="86" font-size="18" fill="#f2e8da" text-anchor="middle">Highnoon</text>
+      <text class="sans" x="770" y="104" font-size="12.5" fill="#a39382" text-anchor="middle">Manager, Software Dev</text>
+    </g>
+    <g style="animation-delay:1.65s" class="pop">
+      <circle cx="940" cy="196" r="6" fill="#15110f" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="940" y="230" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2024–25</text>
+      <text class="serif" x="940" y="252" font-size="18" fill="#f2e8da" text-anchor="middle">US Group</text>
+      <text class="sans" x="940" y="270" font-size="12.5" fill="#a39382" text-anchor="middle">Deputy Manager, IT</text>
+    </g>
+    <g style="animation-delay:1.93s" class="pop">
+      <circle cx="1090" cy="128" r="8" fill="#e8b77d" stroke="#d9a066" stroke-width="2"/>
+      <text class="mono" x="1090" y="64" font-size="11" fill="#d9a066" letter-spacing="1.4" text-anchor="middle">2026 →</text>
+      <text class="serif" x="1090" y="86" font-size="18" fill="#f2e8da" text-anchor="middle">Alfred® · London</text>
+      <text class="sans" x="1090" y="104" font-size="12.5" fill="#a39382" text-anchor="middle">Staff Software Engineer</text>
+    </g>
+  <circle cx="1090" cy="128" r="8" fill="none" stroke="#e8b77d">
+    <animate attributeName="r" values="8;20;8" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
