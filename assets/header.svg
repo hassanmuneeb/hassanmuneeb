@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Muneeb ul Hassan — Staff Software Engineer, AI-Native Full-Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#121a36"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="360" rx="24"/></clipPath>
+
+    <clipPath id="t1"><rect x="80" y="232" height="34" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;650;650;0;0" keyTimes="0;0.08;0.21;0.24;1"/>
+    </rect></clipPath>
+    <clipPath id="t2"><rect x="80" y="232" height="34" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;650;650;0;0" keyTimes="0;0.25;0.33;0.46;0.49;1"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="80" y="232" height="34" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;650;650;0;0" keyTimes="0;0.5;0.58;0.71;0.74;1"/>
+    </rect></clipPath>
+    <clipPath id="t4"><rect x="80" y="232" height="34" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;650;650;0;0" keyTimes="0;0.75;0.83;0.96;0.99;1"/>
+    </rect></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .blob { mix-blend-mode: screen; }
+    .b1 { animation: drift1 18s ease-in-out infinite alternate; }
+    .b2 { animation: drift2 22s ease-in-out infinite alternate; }
+    .b3 { animation: drift3 26s ease-in-out infinite alternate; }
+    @keyframes drift1 { to { transform: translate(120px, 40px); } }
+    @keyframes drift2 { to { transform: translate(-140px, -30px); } }
+    @keyframes drift3 { to { transform: translate(80px, -60px); } }
+    .fade { opacity: 0; animation: fadeUp 1.2s ease-out forwards; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity="0.55">
+      <circle class="blob b1" cx="980" cy="70" r="160" fill="#14b8a6"/>
+      <circle class="blob b2" cx="1080" cy="300" r="150" fill="#7c3aed"/>
+      <circle class="blob b3" cx="300" cy="380" r="170" fill="#c026d3" opacity="0.6"/>
+    </g>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+
+    <!-- orbit graphic -->
+    <g transform="translate(960 180)" opacity="0.9">
+      <circle r="120" fill="none" stroke="url(#ring)" stroke-opacity="0.35" stroke-dasharray="2 8"/>
+      <circle r="82" fill="none" stroke="url(#ring)" stroke-opacity="0.5"/>
+      <circle r="44" fill="none" stroke="url(#ring)" stroke-opacity="0.7" stroke-dasharray="4 6"/>
+      <circle r="10" fill="url(#ring)" filter="url(#glow)"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+        <circle cx="120" cy="0" r="6" fill="#5eead4" filter="url(#glow)"/>
+        <circle cx="-60" cy="104" r="4" fill="#f0abfc" filter="url(#glow)"/>
+        <circle cx="-60" cy="-104" r="5" fill="#a78bfa" filter="url(#glow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="82" cy="0" r="5" fill="#a78bfa" filter="url(#glow)"/>
+        <circle cx="-82" cy="0" r="3.5" fill="#5eead4" filter="url(#glow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+        <circle cx="44" cy="0" r="4" fill="#f0abfc" filter="url(#glow)"/>
+      </g>
+    </g>
+
+    <!-- text -->
+    <text class="mono fade d1" x="80" y="96" font-size="18" fill="#5eead4">~/hassanmuneeb <tspan fill="#64748b">$</tspan> <tspan fill="#e2e8f0">whoami</tspan></text>
+    <text class="sans fade d2" x="78" y="166" font-size="64" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Muneeb ul Hassan</text>
+    <text class="sans fade d3" x="80" y="208" font-size="24" fill="#cbd5e1" font-weight="500">Staff Software Engineer <tspan fill="#64748b">·</tspan> AI-Native Full-Stack <tspan fill="#64748b">·</tspan> Lahore, PK</text>
+
+    <text class="mono" x="80" y="256" font-size="20" fill="#a78bfa">❯</text>
+    <g class="mono" font-size="20" fill="#e2e8f0" transform="translate(28 0)">
+      <text clip-path="url(#t1)" x="80" y="256">Turning product briefs into production systems</text>
+      <text clip-path="url(#t2)" x="80" y="256">Event-driven AWS · Python/FastAPI · React Native</text>
+      <text clip-path="url(#t3)" x="80" y="256">Directing coding agents, reviewing every line</text>
+      <text clip-path="url(#t4)" x="80" y="256">Where money, compliance and partners meet</text>
+    </g>
+
+    <g class="sans" font-size="14" fill="#94a3b8">
+      <rect x="80" y="292" width="196" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#5eead4" stroke-opacity="0.35"/>
+      <circle cx="100" cy="307" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="114" y="312" fill="#e2e8f0">Building at Alfred®, UK</text>
+      <rect x="288" y="292" width="212" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#a78bfa" stroke-opacity="0.35"/>
+      <text x="306" y="312" fill="#e2e8f0">~10 years shipping software</text>
+    </g>
+  </g>
+</svg>
