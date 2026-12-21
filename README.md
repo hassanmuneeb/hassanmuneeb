@@ -1,12 +1,5 @@
 <img src="assets/hero-compass.svg" width="100%" alt="Muneeb ul Hassan — Staff Software Engineer, AI-native full-stack. A compass over topographic lines points from Lahore towards London. “My battlefield is complexity, but my compass is empathy.”" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hassanmuneeb">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:muneeb_ul_hassan@live.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://x.com/KoffeeHassan">X</a> &nbsp;·&nbsp;
-  <a href="https://alfred.co.uk">Alfred®</a>
-</p>
-
 <img src="assets/contributions.svg" width="100%" alt="Contribution graph for the last 12 months, refreshed daily." />
 
 I take regulated products from build to launch. I work **AI-first**: I turn product briefs into precise specs, guide coding agents to production-grade, tested code, then review and harden every change myself. I'm at my best where **money, compliance and external partners meet**: insurance APIs, payments, regulated messaging and event-driven AWS. Previously Principal Engineer and Software Development Manager.
