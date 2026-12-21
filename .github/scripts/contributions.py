@@ -48,10 +48,11 @@ LEVEL = {
     "FOURTH_QUARTILE": "#e8b77d",
 }
 
-CELL, GAP = 14, 4
-STEP = CELL + GAP
-GX, GY = 40, 104
-W, H = 1200, 300
+CELL = 12
+STEP = 15.4  # 53 weeks across an 880px canvas
+GX, GY = 32, 126
+W, H = 880, 348
+ROWS_END = GY + 7 * STEP
 
 cells, months = [], []
 last_month = None
@@ -60,51 +61,50 @@ for wi, w in enumerate(weeks):
         date = dt.date.fromisoformat(d["date"])
         wd = (date.weekday() + 1) % 7  # Sunday = 0
         x, y = GX + wi * STEP, GY + wd * STEP
-        delay = round(wi * 0.018, 3)
         cells.append(
-            f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3.5" fill="{LEVEL[d["contributionLevel"]]}" '
-            f'style="animation-delay:{delay}s"><title>{d["contributionCount"]} on {d["date"]}</title></rect>'
+            f'<rect x="{x:.1f}" y="{y:.1f}" width="{CELL}" height="{CELL}" rx="3" fill="{LEVEL[d["contributionLevel"]]}" '
+            f'style="animation-delay:{wi * 0.018:.3f}s"><title>{d["contributionCount"]} on {d["date"]}</title></rect>'
         )
     first = dt.date.fromisoformat(w["contributionDays"][0]["date"])
     if first.month != last_month and first.day <= 7 and wi < len(weeks) - 2:
-        months.append(f'<text class="m" x="{GX + wi * STEP}" y="{GY - 12}">{first.strftime("%b").upper()}</text>')
+        months.append(f'<text class="m" x="{GX + wi * STEP:.1f}" y="{GY - 12}">{first.strftime("%b").upper()}</text>')
         last_month = first.month
 
-legend_x = GX
-legend = [f'<text class="m" x="{legend_x}" y="{GY + 7 * STEP + 26}">DECAF</text>']
+# stats row + legend
+SY = ROWS_END + 66
+cols = [
+    (f"{longest}<tspan font-size='16' fill='#a39382'> days</tspan>", "LONGEST STREAK"),
+    (f"{active}<tspan font-size='16' fill='#a39382'> days</tspan>", "ACTIVE DAYS"),
+    (f"{best['contributionCount']}<tspan font-size='16' fill='#a39382'> on {best_date}</tspan>", "BEST DAY"),
+]
+stats = "".join(
+    f'<text class="v" x="{GX + i * 190}" y="{SY:.0f}">{v}</text><text class="m" x="{GX + i * 190}" y="{SY + 24:.0f}">{l}</text>'
+    for i, (v, l) in enumerate(cols))
+LX = W - 32 - 262
+legend = [f'<text class="m" x="{LX}" y="{SY - 6:.0f}">DECAF</text>']
 for i, c in enumerate(LEVEL.values()):
-    legend.append(f'<rect x="{legend_x + 46 + i * 18}" y="{GY + 7 * STEP + 15}" width="14" height="14" rx="3.5" fill="{c}"/>')
-legend.append(f'<text class="m" x="{legend_x + 46 + 5 * 18 + 6}" y="{GY + 7 * STEP + 26}">DOUBLE SHOT</text>')
-
-SX = GX + 53 * STEP + 34  # stats column
-
-
-def stat(y, value, label):
-    return (f'<text class="v" x="{SX}" y="{y}">{value}</text>'
-            f'<text class="m" x="{SX}" y="{y + 20}">{label}</text>')
-
+    legend.append(f'<rect x="{LX + 56 + i * 18}" y="{SY - 17:.0f}" width="14" height="14" rx="3" fill="{c}"/>')
+legend.append(f'<text class="m" x="{LX + 56 + 5 * 18 + 8}" y="{SY - 6:.0f}">DOUBLE SHOT</text>')
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-<title id="t">{cal["totalContributions"]:,} contributions in the last year. Longest streak {longest} days, current streak {current} days.</title>
+<title id="t">{cal["totalContributions"]:,} contributions in the last year. Longest streak {longest} days, {active} active days, best day {best['contributionCount']} on {best_date}.</title>
 <style>
   .serif {{ font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; }}
-  .m {{ font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 10.5px; fill: #8c7b6b; letter-spacing: 1.2px; }}
+  .m {{ font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 12px; fill: #8c7b6b; letter-spacing: 1.1px; }}
   .v {{ font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; font-size: 30px; fill: #f2e8da; }}
   rect[style] {{ opacity: 0; animation: in .5s ease-out forwards; }}
   @keyframes in {{ to {{ opacity: 1; }} }}
 </style>
 <rect width="{W}" height="{H}" rx="18" fill="#15110f"/>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="#2f2721"/>
-<text class="m" x="{GX}" y="42" fill="#d9a066" style="fill:#d9a066">ACTIVITY · LAST 12 MONTHS</text>
-<text class="serif" x="{GX}" y="74" font-size="26" fill="#f2e8da">{cal["totalContributions"]:,} contributions <tspan font-style="italic" fill="#a39382">brewed this year</tspan></text>
-<text class="m" x="{W - 40}" y="42" text-anchor="end">UPDATED {updated.upper()}</text>
+<text class="m" x="{GX}" y="42" style="fill:#d9a066;font-size:13px">ACTIVITY · LAST 12 MONTHS</text>
+<text class="m" x="{W - 32}" y="42" text-anchor="end">UPDATED {updated.upper()}</text>
+<text class="serif" x="{GX}" y="82" font-size="28" fill="#f2e8da">{cal["totalContributions"]:,} contributions <tspan font-style="italic" fill="#a39382">brewed this year</tspan></text>
 {''.join(months)}
 {''.join(cells)}
+<line x1="{GX}" y1="{ROWS_END + 16:.0f}" x2="{W - 32}" y2="{ROWS_END + 16:.0f}" stroke="#2f2721"/>
+{stats}
 {''.join(legend)}
-<line x1="{SX - 18}" y1="{GY - 4}" x2="{SX - 18}" y2="{GY + 7 * STEP - 4}" stroke="#2f2721"/>
-{stat(GY + 22, f"{longest}<tspan font-size='15' fill='#a39382'> days</tspan>", "LONGEST STREAK")}
-{stat(GY + 72, f"{active}<tspan font-size='15' fill='#a39382'> days</tspan>", "ACTIVE DAYS")}
-{stat(GY + 122, f"{best['contributionCount']}<tspan font-size='15' fill='#a39382'> on {best_date}</tspan>", "BEST DAY")}
 </svg>
 """
 

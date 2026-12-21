@@ -1,57 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t">
-  <title id="t">Selected work. Motor insurance launch: Technical lead and partner contact on OpenGI's Mobius APIs: quote, bind, payment and activation, demoed to Allianz.; Dispatch: Regulated email, push and SMS with a provable record of every message, versioned intake and daily integrity checks.; AI test agent: Runs the mobile journey in a headless browser, not a simulator, and showed fewer than half the quote questions affect price.; Election Portal: Built a national TV network's digital platform from scratch, plus a React app wired to Vizrt that drove on-air election graphics.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640" role="img" aria-labelledby="t">
+  <title id="t">Selected work. Motor insurance launch: Technical lead and partner contact on OpenGI's Mobius APIs: quote, bind, payment and activation, demoed live to OpenGI and Allianz.; Dispatch: Regulated email, push and SMS with a provable record of every message, versioned event intake and daily integrity checks.; AI test agent: Runs the mobile journey in a headless browser instead of a simulator, and showed fewer than half the quote questions affect price.; Election Portal: Built a national TV network's digital platform from scratch, plus a React app wired to Vizrt that drove live on-air election graphics.</title>
   <style>
     .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; }
     .sans { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .mono { font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
-  </style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }</style>
   
   <g transform="translate(0 0)">
-    <rect x="0.5" y="0.5" width="589" height="249" rx="18" fill="#1a1613" stroke="#2f2721"/>
-    <g transform="translate(538 48)" fill="none" stroke="#d9a066" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -16l14 5v10c0 9-6 15-14 18c-8-3-14-9-14-18v-10z"/><path d="M-6 1l4 4l8-8"/></g>
-    <text class="mono" x="32" y="44" font-size="11.5" fill="#d9a066" letter-spacing="1.6">01 — INSURANCE · ALFRED®</text>
-    <text class="serif" x="31" y="84" font-size="31" fill="#f2e8da">Motor insurance launch</text>
-    <text class="sans" x="32" y="118" font-size="14.5" fill="#b3a493">Technical lead and partner contact on OpenGI's Mobius APIs:</text>
-    <text class="sans" x="32" y="139" font-size="14.5" fill="#b3a493">quote, bind, payment and activation, demoed to Allianz.</text>
-    <line x1="32" y1="160" x2="558" y2="160" stroke="#2f2721"/>
-    <rect x="32" y="206" width="66" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="65" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">OpenGI</text><rect x="106" y="206" width="74" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="143" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">FastAPI</text><rect x="188" y="206" width="126" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="251" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Step Functions</text>
-    <text class="serif" x="558" y="200" font-size="30" font-style="italic" fill="#e8b77d" text-anchor="end">fail-closed</text>
-    <text class="mono" x="558" y="222" font-size="10.5" fill="#8c7b6b" letter-spacing="1.3" text-anchor="end">POLICY BINDING</text>
+    <rect x="0.5" y="0.5" width="431" height="311" rx="18" fill="#1a1613" stroke="#2f2721"/>
+    <g transform="translate(386 50)" fill="none" stroke="#d9a066" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -16l14 5v10c0 9-6 15-14 18c-8-3-14-9-14-18v-10z"/><path d="M-6 1l4 4l8-8"/></g>
+    <text class="mono" x="26" y="42" font-size="12" fill="#d9a066" letter-spacing="1.3">01 — INSURANCE · ALFRED®</text>
+    <text class="serif" x="25" y="84" font-size="29" fill="#f2e8da">Motor insurance launch</text>
+    <text class="sans" x="26" y="122" font-size="15.5" fill="#bcae9e">Technical lead and partner contact on OpenGI's</text><text class="sans" x="26" y="145" font-size="15.5" fill="#bcae9e">Mobius APIs: quote, bind, payment and</text><text class="sans" x="26" y="168" font-size="15.5" fill="#bcae9e">activation, demoed live to OpenGI and Allianz.</text>
+    <line x1="26" y1="188" x2="406" y2="188" stroke="#2f2721"/>
+    <text class="serif" x="26" y="230" font-size="30" font-style="italic" fill="#e8b77d">fail-closed</text>
+    <text class="mono" x="406" y="228" font-size="12" fill="#8c7b6b" letter-spacing="1.1" text-anchor="end">POLICY BINDING</text>
+    <rect x="26" y="266" width="70" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="61" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">OpenGI</text><rect x="104" y="266" width="77" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="142" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">FastAPI</text><rect x="189" y="266" width="130" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="254" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">Step Functions</text>
   </g>
-  <g transform="translate(610 0)">
-    <rect x="0.5" y="0.5" width="589" height="249" rx="18" fill="#1a1613" stroke="#2f2721"/>
-    <g transform="translate(538 48)" fill="none" stroke="#d9a066" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-24" y="-6" width="16" height="12" rx="2"/><path d="M-8 0h6M-2 0c6 0 6-12 12-12M-2 0h12M-2 0c6 0 6 12 12 12"/><circle cx="14" cy="-12" r="3"/><circle cx="14" cy="0" r="3"/><circle cx="14" cy="12" r="3"/></g>
-    <text class="mono" x="32" y="44" font-size="11.5" fill="#d9a066" letter-spacing="1.6">02 — MESSAGING · ALFRED®</text>
-    <text class="serif" x="31" y="84" font-size="31" fill="#f2e8da">Dispatch</text>
-    <text class="sans" x="32" y="118" font-size="14.5" fill="#b3a493">Regulated email, push and SMS with a provable record of</text>
-    <text class="sans" x="32" y="139" font-size="14.5" fill="#b3a493">every message, versioned intake and daily integrity checks.</text>
-    <line x1="32" y1="160" x2="558" y2="160" stroke="#2f2721"/>
-    <rect x="32" y="206" width="103" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="84" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Customer.io</text><rect x="143" y="206" width="103" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="195" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">EventBridge</text><rect x="255" y="206" width="37" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="273" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">k6</text>
-    <text class="serif" x="558" y="200" font-size="30" font-style="italic" fill="#e8b77d" text-anchor="end">~2 weeks</text>
-    <text class="mono" x="558" y="222" font-size="10.5" fill="#8c7b6b" letter-spacing="1.3" text-anchor="end">DISCOVERY → PRODUCTION</text>
+  <g transform="translate(448 0)">
+    <rect x="0.5" y="0.5" width="431" height="311" rx="18" fill="#1a1613" stroke="#2f2721"/>
+    <g transform="translate(386 50)" fill="none" stroke="#d9a066" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-24" y="-6" width="16" height="12" rx="2"/><path d="M-8 0h6M-2 0c6 0 6-12 12-12M-2 0h12M-2 0c6 0 6 12 12 12"/><circle cx="14" cy="-12" r="3"/><circle cx="14" cy="0" r="3"/><circle cx="14" cy="12" r="3"/></g>
+    <text class="mono" x="26" y="42" font-size="12" fill="#d9a066" letter-spacing="1.3">02 — MESSAGING · ALFRED®</text>
+    <text class="serif" x="25" y="84" font-size="29" fill="#f2e8da">Dispatch</text>
+    <text class="sans" x="26" y="122" font-size="15.5" fill="#bcae9e">Regulated email, push and SMS with a provable</text><text class="sans" x="26" y="145" font-size="15.5" fill="#bcae9e">record of every message, versioned event intake</text><text class="sans" x="26" y="168" font-size="15.5" fill="#bcae9e">and daily integrity checks.</text>
+    <line x1="26" y1="188" x2="406" y2="188" stroke="#2f2721"/>
+    <text class="serif" x="26" y="230" font-size="30" font-style="italic" fill="#e8b77d">~2 weeks</text>
+    <text class="mono" x="406" y="228" font-size="12" fill="#8c7b6b" letter-spacing="1.1" text-anchor="end">DISCOVERY → PRODUCTION</text>
+    <rect x="26" y="266" width="108" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="80" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">Customer.io</text><rect x="142" y="266" width="108" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="195" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">EventBridge</text><rect x="257" y="266" width="39" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="277" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">k6</text>
   </g>
-  <g transform="translate(0 270)">
-    <rect x="0.5" y="0.5" width="589" height="249" rx="18" fill="#1a1613" stroke="#2f2721"/>
-    <g transform="translate(538 48)" fill="none" stroke="#d9a066" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-16" width="40" height="32" rx="4"/><line x1="-20" y1="-8" x2="20" y2="-8"/><path d="M2 -4l-7 10h6l-3 8l9-12h-6l3-6z"/></g>
-    <text class="mono" x="32" y="44" font-size="11.5" fill="#d9a066" letter-spacing="1.6">03 — AGENTIC TESTING · ALFRED®</text>
-    <text class="serif" x="31" y="84" font-size="31" fill="#f2e8da">AI test agent</text>
-    <text class="sans" x="32" y="118" font-size="14.5" fill="#b3a493">Runs the mobile journey in a headless browser, not a simulator,</text>
-    <text class="sans" x="32" y="139" font-size="14.5" fill="#b3a493">and showed fewer than half the quote questions affect price.</text>
-    <line x1="32" y1="160" x2="558" y2="160" stroke="#2f2721"/>
-    <rect x="32" y="206" width="96" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="80" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Playwright</text><rect x="136" y="206" width="111" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="191" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">React Native</text><rect x="255" y="206" width="66" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="288" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Agents</text>
-    <text class="serif" x="558" y="200" font-size="30" font-style="italic" fill="#e8b77d" text-anchor="end">min → sec</text>
-    <text class="mono" x="558" y="222" font-size="10.5" fill="#8c7b6b" letter-spacing="1.3" text-anchor="end">PER RUN · NO MODEL COST</text>
+  <g transform="translate(0 328)">
+    <rect x="0.5" y="0.5" width="431" height="311" rx="18" fill="#1a1613" stroke="#2f2721"/>
+    <g transform="translate(386 50)" fill="none" stroke="#d9a066" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-16" width="40" height="32" rx="4"/><line x1="-20" y1="-8" x2="20" y2="-8"/><path d="M2 -4l-7 10h6l-3 8l9-12h-6l3-6z"/></g>
+    <text class="mono" x="26" y="42" font-size="12" fill="#d9a066" letter-spacing="1.3">03 — AGENTIC TESTING · ALFRED®</text>
+    <text class="serif" x="25" y="84" font-size="29" fill="#f2e8da">AI test agent</text>
+    <text class="sans" x="26" y="122" font-size="15.5" fill="#bcae9e">Runs the mobile journey in a headless browser</text><text class="sans" x="26" y="145" font-size="15.5" fill="#bcae9e">instead of a simulator, and showed fewer than</text><text class="sans" x="26" y="168" font-size="15.5" fill="#bcae9e">half the quote questions affect price.</text>
+    <line x1="26" y1="188" x2="406" y2="188" stroke="#2f2721"/>
+    <text class="serif" x="26" y="230" font-size="30" font-style="italic" fill="#e8b77d">min → sec</text>
+    <text class="mono" x="406" y="228" font-size="12" fill="#8c7b6b" letter-spacing="1.1" text-anchor="end">PER RUN · NO MODEL COST</text>
+    <rect x="26" y="266" width="100" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="76" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">Playwright</text><rect x="134" y="266" width="115" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="192" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">React Native</text>
   </g>
-  <g transform="translate(610 270)">
-    <rect x="0.5" y="0.5" width="589" height="249" rx="18" fill="#1a1613" stroke="#2f2721"/>
-    <g transform="translate(538 48)" fill="none" stroke="#d9a066" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-6" width="32" height="22" rx="3"/><path d="M-8 -14a11 11 0 0 1 16 0M-13 -20a18 18 0 0 1 26 0"/></g>
-    <text class="mono" x="32" y="44" font-size="11.5" fill="#d9a066" letter-spacing="1.6">04 — BROADCAST · GNN</text>
-    <text class="serif" x="31" y="84" font-size="31" fill="#f2e8da">Election Portal</text>
-    <text class="sans" x="32" y="118" font-size="14.5" fill="#b3a493">Built a national TV network's digital platform from scratch, plus</text>
-    <text class="sans" x="32" y="139" font-size="14.5" fill="#b3a493">a React app wired to Vizrt that drove on-air election graphics.</text>
-    <line x1="32" y1="160" x2="558" y2="160" stroke="#2f2721"/>
-    <rect x="32" y="206" width="59" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="62" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">React</text><rect x="99" y="206" width="59" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="128" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Vizrt</text><rect x="166" y="206" width="74" height="24" rx="12" fill="none" stroke="#3a3029"/><text class="mono" x="203" y="222" font-size="11.5" fill="#a39382" text-anchor="middle">Laravel</text>
-    <text class="serif" x="558" y="200" font-size="30" font-style="italic" fill="#e8b77d" text-anchor="end">on air</text>
-    <text class="mono" x="558" y="222" font-size="10.5" fill="#8c7b6b" letter-spacing="1.3" text-anchor="end">LIVE NATIONAL TV</text>
+  <g transform="translate(448 328)">
+    <rect x="0.5" y="0.5" width="431" height="311" rx="18" fill="#1a1613" stroke="#2f2721"/>
+    <g transform="translate(386 50)" fill="none" stroke="#d9a066" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-6" width="32" height="22" rx="3"/><path d="M-8 -14a11 11 0 0 1 16 0M-13 -20a18 18 0 0 1 26 0"/></g>
+    <text class="mono" x="26" y="42" font-size="12" fill="#d9a066" letter-spacing="1.3">04 — BROADCAST · GNN</text>
+    <text class="serif" x="25" y="84" font-size="29" fill="#f2e8da">Election Portal</text>
+    <text class="sans" x="26" y="122" font-size="15.5" fill="#bcae9e">Built a national TV network's digital platform</text><text class="sans" x="26" y="145" font-size="15.5" fill="#bcae9e">from scratch, plus a React app wired to Vizrt</text><text class="sans" x="26" y="168" font-size="15.5" fill="#bcae9e">that drove live on-air election graphics.</text>
+    <line x1="26" y1="188" x2="406" y2="188" stroke="#2f2721"/>
+    <text class="serif" x="26" y="230" font-size="30" font-style="italic" fill="#e8b77d">on air</text>
+    <text class="mono" x="406" y="228" font-size="12" fill="#8c7b6b" letter-spacing="1.1" text-anchor="end">LIVE NATIONAL TV</text>
+    <rect x="26" y="266" width="62" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="57" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">React</text><rect x="96" y="266" width="62" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="127" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">Vizrt</text><rect x="166" y="266" width="77" height="26" rx="13" fill="none" stroke="#3d322a"/><text class="mono" x="205" y="284" font-size="12.5" fill="#a39382" text-anchor="middle">Laravel</text>
   </g>
 </svg>
