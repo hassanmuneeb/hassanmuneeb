@@ -90,10 +90,13 @@ I work **AI-first**: I turn product briefs into precise specs, direct coding age
 
 ```python
 class MuneebUlHassan(Engineer):
-    role      = "Staff Software Engineer @ Alfred®"
-    workflow  = ["spec", "direct agents", "review every line", "test", "ship"]
-    patterns  = ["event-driven", "transactional outbox", "idempotency", "fail-closed", "ADRs"]
-    cares_about = ["correctness where money moves", "privacy by default", "the team"]
+    role = "Staff Software Engineer @ Alfred®"
+    workflow = ["spec", "direct agents", "review every line",
+                "test", "ship"]
+    patterns = ["event-driven", "transactional outbox",
+                "idempotency", "fail-closed", "ADRs"]
+    cares_about = ["correctness where money moves",
+                   "privacy by default", "the team"]
 
     def solve(self, problem):
         return problem.understand().simplify().ship()
