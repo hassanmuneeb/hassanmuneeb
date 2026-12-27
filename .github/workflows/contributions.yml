@@ -1,0 +1,32 @@
+name: Refresh contribution graph
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graph
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render SVG
+        run: python3 .github/scripts/contributions.py "${{ github.repository_owner }}" assets/contributions.svg
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets/contributions.svg; then
+            echo "No change"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.svg
+          git commit -m "Refresh contribution graph"
+          git pull --rebase
+          git push
