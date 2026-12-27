@@ -1,27 +1,55 @@
 """Render the contribution calendar as an on-brand SVG.
 
-Usage: GITHUB_TOKEN=... python contributions.py <login> <out.svg>
-Runs daily from .github/workflows/contributions.yml.
+Usage: python contributions.py <login> <out.svg>
+Runs on a schedule from .github/workflows/contributions.yml.
+
+Reads the same calendar github.com shows on the profile page. The GraphQL API is
+not used on purpose: it buckets some activity onto different days and returns a
+different total, so the two graphs would disagree.
 """
 import datetime as dt
-import json
-import os
+import html
+import re
 import sys
 import urllib.request
 
 LOGIN, OUT = sys.argv[1], sys.argv[2]
 
-QUERY = """query($login:String!){user(login:$login){contributionsCollection{
-contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}"""
-
 req = urllib.request.Request(
-    "https://api.github.com/graphql",
-    data=json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode(),
-    headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"},
+    f"https://github.com/users/{LOGIN}/contributions",
+    headers={"User-Agent": "Mozilla/5.0 (profile-graph)", "X-Requested-With": "XMLHttpRequest", "Accept-Language": "en"},
 )
-cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-weeks = cal["weeks"]
-days = [d for w in weeks for d in w["contributionDays"]]
+page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+
+LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
+tips = {i: html.unescape(t).strip() for i, t in re.findall(r'<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]*)<', page)}
+days = []
+for tag in re.findall(r"<td[^>]*ContributionCalendar-day[^>]*>", page):
+    attr = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+    if "data-date" not in attr:
+        continue
+    m = re.match(r"(No|[\d,]+) contributions? on ", tips.get(attr["id"], ""))
+    if not m:
+        sys.exit(f"No readable count for {attr['data-date']}; keeping the existing graph.")
+    days.append({
+        "date": attr["data-date"],
+        "contributionCount": 0 if m[1] == "No" else int(m[1].replace(",", "")),
+        "contributionLevel": LEVELS[int(attr["data-level"])],
+    })
+days.sort(key=lambda d: d["date"])
+
+# Never publish numbers that disagree with GitHub's own headline.
+headline = re.search(r"([\d,]+)\s+contributions?\s+in the last year", page)
+total = sum(d["contributionCount"] for d in days)
+if not headline or int(headline[1].replace(",", "")) != total or len(days) < 350:
+    sys.exit(f"Parsed {total} over {len(days)} days but GitHub shows {headline and headline[1]}; keeping the existing graph.")
+
+weeks = []
+for d in days:
+    if not weeks or dt.date.fromisoformat(d["date"]).weekday() == 6:  # Sunday starts a column
+        weeks.append({"contributionDays": []})
+    weeks[-1]["contributionDays"].append(d)
+cal = {"totalContributions": total, "weeks": weeks}
 
 # streaks
 longest = run = 0
@@ -99,7 +127,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="#2f2721"/>
 <text class="m" x="{GX}" y="42" style="fill:#d9a066;font-size:13px">ACTIVITY · LAST 12 MONTHS</text>
 <text class="m" x="{W - 32}" y="42" text-anchor="end">UPDATED {updated.upper()}</text>
-<text class="serif" x="{GX}" y="82" font-size="28" fill="#f2e8da">{cal["totalContributions"]:,} contributions <tspan font-style="italic" fill="#a39382">brewed this year</tspan></text>
+<text class="serif" x="{GX}" y="82" font-size="28" fill="#f2e8da">{cal["totalContributions"]:,} contributions <tspan font-style="italic" fill="#a39382">brewed in the last year</tspan></text>
 {''.join(months)}
 {''.join(cells)}
 <line x1="{GX}" y1="{ROWS_END + 16:.0f}" x2="{W - 32}" y2="{ROWS_END + 16:.0f}" stroke="#2f2721"/>
